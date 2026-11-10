@@ -204,7 +204,7 @@
     .hero-subtitle sup { font-size: .6em; }
     @media (max-width: 640px) { .hero-subtitle { font-size: 18px; line-height: 29px; } }
     .hero-actions { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-bottom: var(--space-5); }
-    .btn-primary, .btn-ghost, .btn-linkedin, .btn-x {
+    .btn-primary, .btn-ghost, .btn-linkedin, .btn-x, .btn-scholar {
       display: inline-flex; align-items: center; gap: 10px;
       min-height: 48px; padding: 0 24px; border-radius: var(--radius-pill);
       font-family: var(--sans); font-size: 15px; font-weight: 600; cursor: pointer;
@@ -218,9 +218,11 @@
     .btn-linkedin:hover { background: #084e96; border-color: #084e96; }
     .btn-x { background: #000; color: #fff; border: 1px solid #000; }
     .btn-x:hover { background: #2b2b2b; border-color: #2b2b2b; }
-    .btn-primary svg, .btn-linkedin svg, .btn-x svg { width: 18px; height: 18px; flex: none; display: block; }
+    .btn-scholar { background: #4285f4; color: #fff; border: 1px solid #4285f4; }
+    .btn-scholar:hover { background: #2f6fd8; border-color: #2f6fd8; }
+    .btn-primary svg, .btn-linkedin svg, .btn-x svg, .btn-scholar svg { width: 18px; height: 18px; flex: none; display: block; }
     .btn-linkedin svg, .btn-x svg { fill: currentColor; }
-    .btn-primary svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .btn-primary svg, .btn-scholar svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
     .contact-bar { display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 14px; color: var(--ink-muted); }
     .contact-bar a { border-bottom: 1px solid var(--line); padding-bottom: 1px; transition: color .2s, border-color .2s; }
     .contact-bar a:hover { color: var(--navy); border-color: var(--navy); }
@@ -486,6 +488,7 @@
         <a class="btn-primary" href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span data-i18n="hero.cta">Échanger avec moi</span></a>
         <a class="btn-linkedin" href="https://www.linkedin.com/in/sebastien-tran-415b355/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0z"/></svg><span>LinkedIn</span></a>
         <a class="btn-x" href="https://x.com/sebtran" target="_blank" rel="noopener" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg><span>X</span></a>
+        <a class="btn-scholar" href="https://scholar.google.fr/citations?hl=fr&amp;user=rSPDW5kAAAAJ" target="_blank" rel="noopener" aria-label="Google Scholar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12.5V17c3 2.2 9 2.2 12 0v-4.5"/></svg><span>Google Scholar</span></a>
       </div>
       <div class="contact-bar">
         <a href="mailto:stran@audencia.com">stran@audencia.com</a>
@@ -507,7 +510,7 @@
 <!-- ══ BY THE NUMBERS ══ -->
 <div class="stats-banner">
   <div class="stats-inner">
-    <div class="stat-item"><div class="stat-num serif">35</div><div class="stat-lbl" data-i18n="stats.tribunes">Tribunes &amp; médias</div></div>
+    <div class="stat-item"><div class="stat-num serif">38</div><div class="stat-lbl" data-i18n="stats.tribunes">Tribunes &amp; médias</div></div>
     <div class="stat-item"><div class="stat-num serif">20</div><div class="stat-lbl" data-i18n="stats.articles">Articles évalués par les pairs</div></div>
     <div class="stat-item"><div class="stat-num serif">13</div><div class="stat-lbl" data-i18n="stats.books">Ouvrages &amp; chapitres</div></div>
     <div class="stat-item"><div class="stat-num serif">53</div><div class="stat-lbl" data-i18n="stats.comms">Communications</div></div>
@@ -605,7 +608,10 @@
           <li>Canet &amp; Tran (2017). Quel est le rôle du substrat technique dans l'appropriation d'une innovation managériale. <em>Management International</em> — CNRS 3 / FNEGE 2</li>
           <li>Tran &amp; Bertin (2015). Changing organizational models of IT departments as a result of cloud computing. <em>Systèmes d'Information et Management, 20(4)</em> — CNRS 2 / FNEGE 2</li>
           <li>Tran (2014). Quelle contribution des technologies collaboratives à la configuration des organisations ? <em>Systèmes d'Information et Management, 19(2)</em>, p. 73-109 — CNRS 2 / FNEGE 2</li>
+          <li>Tran (coord.) (2013). <em>L'impact du Web 2.0 sur les organisations</em>. Springer Science (ouvrage labellisé par la FNEGE)</li>
           <li>Tran &amp; Favre-Bonté (2013). L'apport d'Internet aux petites entreprises touristiques dans la construction de leur positionnement stratégique : le cas des hébergeurs. <em>Revue Internationale des PME, 26(1)</em>, p. 45-64 — CNRS 4 / FNEGE 3</li>
+          <li>Tran (2013). Propositions de configurations types entre SI, outils de gestion et l'organisation. <em>Revue Française de Gestion Industrielle, 32(3)</em>, p. 29-43 — CNRS 4</li>
+          <li>Tran (2012). Le pilotage des entreprises étendues : le rôle du SI dans le dispositif de gestion. <em>Finance Contrôle Stratégie, 15(1-2)</em> — CNRS 3 / FNEGE 3</li>
           <li>Tran (2010). Quand les TIC réussissent trop bien dans les organisations : le cas du courrier électronique chez les managers. <em>Management &amp; Avenir, 34</em>, p. 200-215 — CNRS 4 / FNEGE 3</li>
           <li>Tran (coord.) (2010). <em>Les stratégies de rétention de l'entreprise</em>, sous la direction de J.-F. Trinquecoste. Dareios, 224 p.</li>
           <li>Tran &amp; Poulin (2010). <em>Information and Communication Technologies and SMEs: From theory to practice</em>. Cambridge Scholars Publishing</li>
@@ -721,17 +727,20 @@
       <li class="tribune-row" data-cat="transition" data-date="2023-10-17"><span class="tribune-date"></span><div class="tribune-main"><a href="https://www.hbrfrance.fr/innovation/linnovation-et-la-transition-ecologique-sont-ils-vraiment-compatibles-60292" target="_blank" rel="noopener">L'innovation et la transition écologique sont-ils vraiment compatibles ?</a><div class="tribune-media">HBR France</div></div><span class="tribune-cat"></span></li>
       <li class="tribune-row" data-cat="transition" data-date="2023-09-06"><span class="tribune-date"></span><div class="tribune-main"><span class="no-link">Former aux enjeux de la transition dans l'enseignement supérieur</span><div class="tribune-media">Les Échos</div></div><span class="tribune-cat"></span></li>
       <li class="tribune-row" data-cat="education" data-date="2023-05-30"><span class="tribune-date"></span><div class="tribune-main"><a href="https://blog.educpros.fr/sebastien-tran/2023/05/30/parcoursup-pourquoi-la-plateforme-est-elle-aussi-anxiogene/" target="_blank" rel="noopener">Parcoursup : pourquoi la plateforme est-elle aussi anxiogène ?</a><div class="tribune-media">Educpro</div></div><span class="tribune-cat"></span></li>
+      <li class="tribune-row" data-cat="ia" data-date="2023-04-01"><span class="tribune-date"></span><div class="tribune-main"><a href="https://management-datascience.org/articles/23569/" target="_blank" rel="noopener">ChatGPT va-t-il disrupter l'enseignement supérieur ?</a><div class="tribune-media">Management &amp; Data Science</div></div><span class="tribune-cat"></span></li>
       <li class="tribune-row" data-cat="rh" data-date="2023-03-21"><span class="tribune-date"></span><div class="tribune-main"><a href="https://theconversation.com/lultra-flexibilite-en-entreprise-une-attente-de-plus-en-plus-forte-chez-les-futurs-diplomes-201918" target="_blank" rel="noopener">L'ultra-flexibilité en entreprise, une attente de plus en plus forte chez les jeunes diplômés</a><div class="tribune-media">The Conversation France</div></div><span class="tribune-cat"></span></li>
       <li class="tribune-row" data-cat="education" data-date="2023-01-13"><span class="tribune-date"></span><div class="tribune-main"><a href="https://blog.educpros.fr/sebastien-tran/2023/01/13/le-marche-du-travail-des-jeunes-diplomes-du-superieur-en-2030-vers-le-plein-emploi/" target="_blank" rel="noopener">Le marché du travail des jeunes diplômés du supérieur en 2030 : vers le plein emploi ?</a><div class="tribune-media">Educpro</div></div><span class="tribune-cat"></span></li>
       <li class="tribune-row" data-cat="rh" data-date="2022-12-27"><span class="tribune-date"></span><div class="tribune-main"><a href="https://www.hbrfrance.fr/management/allons-nous-vers-une-amplification-des-paradoxes-manageriaux-50526" target="_blank" rel="noopener">Le fossé grandit-il entre les objectifs des entreprises et les aspirations des salariés ?</a><div class="tribune-media">HBR France</div></div><span class="tribune-cat"></span></li>
       <li class="tribune-row" data-cat="education" data-date="2022-12-08"><span class="tribune-date"></span><div class="tribune-main"><a href="https://blog.educpros.fr/sebastien-tran/2022/12/08/la-culture-scientifique-doit-elle-etre-reservee-aux-formations-scientifiques-et-aux-ecoles-dingenieurs/" target="_blank" rel="noopener">La culture scientifique doit-elle être réservée aux formations scientifiques et aux écoles d'ingénieurs ?</a><div class="tribune-media">Educpro</div></div><span class="tribune-cat"></span></li>
       <li class="tribune-row" data-cat="rh" data-date="2022-08-25"><span class="tribune-date"></span><div class="tribune-main"><a href="https://theconversation.com/comment-les-drh-se-representent-le-travail-de-demain-186981" target="_blank" rel="noopener">Comment les DRH se représentent le travail de demain ?</a><div class="tribune-media">The Conversation France</div></div><span class="tribune-cat"></span></li>
+      <li class="tribune-row" data-cat="education" data-date="2021-11-03"><span class="tribune-date"></span><div class="tribune-main"><a href="https://management-datascience.org/articles/18606/" target="_blank" rel="noopener">Le digital et les établissements d'enseignement supérieur</a><div class="tribune-media">Management &amp; Data Science</div></div><span class="tribune-cat"></span></li>
       <li class="tribune-row" data-cat="rh" data-date="2021-07-07"><span class="tribune-date"></span><div class="tribune-main"><a href="https://www.hbrfrance.fr/organisation/la-crise-sanitaire-un-accelerateur-dagilite-36877" target="_blank" rel="noopener">La crise sanitaire, un accélérateur d'agilité ?</a><div class="tribune-media">HBR France</div></div><span class="tribune-cat"></span></li>
       <li class="tribune-row" data-cat="innovation" data-date="2021-02-23"><span class="tribune-date"></span><div class="tribune-main"><a href="https://theconversation.com/les-accelerateurs-dentreprises-un-levier-pour-capter-des-ressources-strategiques-155683" target="_blank" rel="noopener">Les accélérateurs d'entreprises, un levier pour capter des ressources stratégiques</a><div class="tribune-media">The Conversation France</div></div><span class="tribune-cat"></span></li>
       <li class="tribune-row" data-cat="rh" data-date="2020-11-09"><span class="tribune-date"></span><div class="tribune-main"><a href="https://theconversation.com/transformation-digitale-le-management-de-portefeuille-de-projets-devient-incontournable-en-entreprise-149380" target="_blank" rel="noopener">Transformation digitale : le management de portefeuille de projets devient incontournable en entreprise</a><div class="tribune-media">The Conversation France</div></div><span class="tribune-cat"></span></li>
       <li class="tribune-row" data-cat="education" data-date="2020-01-09"><span class="tribune-date"></span><div class="tribune-main"><a href="https://theconversation.com/hyperconnexion-en-classe-la-bataille-nest-pas-perdue-129507" target="_blank" rel="noopener">Hyperconnexion en classe : la bataille n'est pas perdue</a><div class="tribune-media">The Conversation France</div></div><span class="tribune-cat"></span></li>
       <li class="tribune-row" data-cat="innovation" data-date="2019-05-07"><span class="tribune-date"></span><div class="tribune-main"><a href="https://www.hbrfrance.fr/strategie/pourquoi-les-plateformes-multifaces-triomphent-sur-le-marche-25790" target="_blank" rel="noopener">Pourquoi les plateformes multifaces triomphent sur le marché</a><div class="tribune-media">HBR France</div></div><span class="tribune-cat"></span></li>
       <li class="tribune-row" data-cat="ia" data-date="2019-02-01"><span class="tribune-date"></span><div class="tribune-main"><a href="https://theconversation.com/lia-nouveau-paradigme-scientifique-dominant-110133" target="_blank" rel="noopener">L'IA : nouveau paradigme scientifique dominant</a><div class="tribune-media">The Conversation France</div></div><span class="tribune-cat"></span></li>
+      <li class="tribune-row" data-cat="education" data-date="2018-11-02"><span class="tribune-date"></span><div class="tribune-main"><a href="https://fr.slideshare.net/slideshow/apec-rh-novembre-2018-numro-millennials/123507940" target="_blank" rel="noopener">Défis et responsabilités de l'enseignement supérieur face aux millennials</a><div class="tribune-media">APEC RH</div></div><span class="tribune-cat"></span></li>
       <li class="tribune-row" data-cat="innovation" data-date="2018-07-13"><span class="tribune-date"></span><div class="tribune-main"><a href="https://theconversation.com/les-robots-vont-ils-devenir-nos-nouveaux-doudous-102219" target="_blank" rel="noopener">Les robots vont-ils devenir nos nouveaux doudous ?</a><div class="tribune-media">The Conversation France</div></div><span class="tribune-cat"></span></li>
       <li class="tribune-row" data-cat="ia" data-date="2018-06-20"><span class="tribune-date"></span><div class="tribune-main"><a href="https://theconversation.com/intelligence-artificielle-vers-une-destruction-creatrice-demplois-97637" target="_blank" rel="noopener">Intelligence Artificielle : vers une destruction créatrice d'emplois</a><div class="tribune-media">The Conversation France</div></div><span class="tribune-cat"></span></li>
       <li class="tribune-row" data-cat="innovation" data-date="2017-08-21"><span class="tribune-date"></span><div class="tribune-main"><a href="https://theconversation.com/linformatique-toute-une-histoire-82622" target="_blank" rel="noopener">L'informatique… toute une histoire !</a><div class="tribune-media">The Conversation France</div></div><span class="tribune-cat"></span></li>
@@ -1072,4 +1081,3 @@
 
 </body>
 </html>
-
