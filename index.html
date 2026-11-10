@@ -134,6 +134,28 @@
       .nav-links { gap: 14px; }
       .nav-links a { font-size: 13px; }
     }
+    /* Grand écran : menu sur une seconde ligne, plus gros et plus lisible */
+    @media (min-width: 1101px) {
+      nav { flex-wrap: wrap; height: auto; row-gap: 0; padding-top: 10px; padding-bottom: 0; background: rgba(255,255,255,.97); }
+      .nav-right { display: contents; }
+      .nav-logo { order: 1; min-height: 40px; }
+      .lang-switch { order: 2; margin-left: auto; }
+      .nav-links {
+        order: 3; flex: 0 0 100%; justify-content: center; flex-wrap: wrap; gap: 6px;
+        padding: 8px 0 10px; margin-top: 8px; border-top: 1px solid var(--line);
+      }
+      .nav-links a {
+        font-size: 16px; font-weight: 600; padding: 9px 16px; border: 0; border-radius: var(--radius-pill);
+        transition: background .2s, color .2s;
+      }
+      .nav-links a:hover { background: var(--navy-tint); color: var(--navy); border: 0; }
+      .nav-links a.active { background: var(--navy); color: #fff; }
+      [id] { scroll-margin-top: 130px; }
+    }
+    @media (min-width: 1101px) and (max-width: 1320px) {
+      .nav-links { gap: 4px; }
+      .nav-links a { font-size: 15px; padding: 8px 13px; }
+    }
     .nav-toggle {
       display: none; flex-direction: column; justify-content: center; gap: 4px;
       width: 44px; height: 44px; align-items: center;
@@ -152,7 +174,8 @@
         padding: 4px var(--space-5) var(--space-4); box-shadow: var(--shadow-card);
       }
       .nav-links.open { display: flex; }
-      .nav-links a { font-size: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+      .nav-links a { font-size: 18px; font-weight: 600; padding: 15px 0; border-bottom: 1px solid var(--line); }
+      .nav-links a.active { color: var(--navy); box-shadow: inset 3px 0 0 var(--amber-bright); padding-left: 12px; }
       .nav-links a:last-child { border-bottom: none; }
     }
     @media (max-width: 520px) {
@@ -1046,6 +1069,22 @@
   })();
 
   (function () {
+    (function () {
+      var links = document.querySelectorAll('.nav-links a[href^="#"]');
+      var map = {};
+      links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
+      function update() {
+        var y = window.scrollY + 160, current = null;
+        Object.keys(map).forEach(function (id) {
+          var el = document.getElementById(id);
+          if (el && el.getBoundingClientRect().top + window.scrollY <= y) current = id;
+        });
+        links.forEach(function (a) { a.classList.toggle('active', current && a === map[current]); });
+      }
+      window.addEventListener('scroll', update, { passive: true });
+      window.addEventListener('resize', update);
+      update();
+    })();
     var btn = document.getElementById('navToggle');
     var links = document.getElementById('navLinks');
     if (!btn || !links) return;
