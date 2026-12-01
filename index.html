@@ -227,7 +227,7 @@
     .hero-subtitle sup { font-size: .6em; }
     @media (max-width: 640px) { .hero-subtitle { font-size: 18px; line-height: 29px; } }
     .hero-actions { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-bottom: var(--space-5); }
-    .btn-primary, .btn-ghost, .btn-linkedin, .btn-x, .btn-scholar {
+    .btn-primary, .btn-ghost, .btn-linkedin, .btn-x, .btn-scholar, .btn-books {
       display: inline-flex; align-items: center; gap: 10px;
       min-height: 48px; padding: 0 24px; border-radius: var(--radius-pill);
       font-family: var(--sans); font-size: 15px; font-weight: 600; cursor: pointer;
@@ -243,9 +243,11 @@
     .btn-x:hover { background: #2b2b2b; border-color: #2b2b2b; }
     .btn-scholar { background: #4285f4; color: #fff; border: 1px solid #4285f4; }
     .btn-scholar:hover { background: #2f6fd8; border-color: #2f6fd8; }
-    .btn-primary svg, .btn-linkedin svg, .btn-x svg, .btn-scholar svg { width: 18px; height: 18px; flex: none; display: block; }
+    .btn-books { background: #f5a623; color: #0b1f4d; border: 1px solid #f5a623; }
+    .btn-books:hover { background: #e0931a; border-color: #e0931a; }
+    .btn-primary svg, .btn-linkedin svg, .btn-x svg, .btn-scholar svg, .btn-books svg { width: 18px; height: 18px; flex: none; display: block; }
     .btn-linkedin svg, .btn-x svg { fill: currentColor; }
-    .btn-primary svg, .btn-scholar svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .btn-primary svg, .btn-scholar svg, .btn-books svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
     .contact-bar { display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 14px; color: var(--ink-muted); }
     .contact-bar a { border-bottom: 1px solid var(--line); padding-bottom: 1px; transition: color .2s, border-color .2s; }
     .contact-bar a:hover { color: var(--navy); border-color: var(--navy); }
@@ -344,6 +346,8 @@
     /* ── PUBLICATIONS ── */
     .pub-list { list-style: none; border-top: 1px solid var(--line); max-width: 900px; }
     .pub-list li { padding: 20px 0; border-bottom: 1px solid var(--line); font-size: 16px; line-height: 26px; }
+    .books-cta { margin: 24px 0 0; }
+    .books-cta a { display: inline-block; font-weight: 600; color: var(--navy); border-bottom: 2px solid var(--amber-bright); padding-bottom: 2px; }
     .pub-list li em { color: var(--ink-muted); font-style: italic; }
 
     /* ── CONFÉRENCES ── */
@@ -486,6 +490,7 @@
       <a href="#videos" data-i18n="nav.video">Prises de parole</a>
       <a href="#tribunes" data-i18n="nav.tribunes">Tribunes &amp; presse</a>
       <a href="#audencia" data-i18n="nav.audencia">L'institution</a>
+      <a href="https://livres-ia.sebastientran.fr/" data-i18n="nav.books">Lectures IA</a>
       <a href="#contact" data-i18n="nav.contact">Échanger</a>
     </div>
     <div class="lang-switch" role="group" aria-label="Choix de la langue / Language">
@@ -512,6 +517,7 @@
         <a class="btn-linkedin" href="https://www.linkedin.com/in/sebastien-tran-415b355/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0z"/></svg><span>LinkedIn</span></a>
         <a class="btn-x" href="https://x.com/sebtran" target="_blank" rel="noopener" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg><span>X</span></a>
         <a class="btn-scholar" href="https://scholar.google.fr/citations?hl=fr&amp;user=rSPDW5kAAAAJ" target="_blank" rel="noopener" aria-label="Google Scholar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12.5V17c3 2.2 9 2.2 12 0v-4.5"/></svg><span>Google Scholar</span></a>
+        <a class="btn-books" href="https://livres-ia.sebastientran.fr/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg><span data-i18n="hero.books">Lectures IA</span></a>
       </div>
       <div class="contact-bar">
         <a href="mailto:stran@audencia.com">stran@audencia.com</a>
@@ -642,6 +648,7 @@
           <li>Tran (2006). The strategic implication of electronic marketplaces: from commerce transactions to interorganizational supply chain activities? <em>International Journal of Business Performance Management, 8(1)</em>, p. 47-61</li>
           <li>Tran &amp; Zmiro (2005). Infomédiation et commerce électronique : vers un renforcement des processus concurrentiels ? In <em>Stratégies concurrentielles : le renouveau théorique en pratique</em> (Le Goff &amp; Bensebaa, éd.), chap. 3, Éditions EMS, p. 87-103</li>
         </ul>
+        <p class="books-cta"><a href="https://livres-ia.sebastientran.fr/" data-i18n="pub.books">📚 Découvrir ma sélection commentée d'ouvrages sur l'intelligence artificielle →</a></p>
       </div>
 
       <!-- Conferences -->
@@ -851,9 +858,9 @@
     fr: {
       pageTitle: "Sébastien Tran – Directeur Général, Audencia Business School",
       "nav.about": "Portrait", "nav.book": "Parution", "nav.career": "Parcours", "nav.publications": "Recherche académique",
-      "nav.conf": "Interventions", "nav.video": "Prises de parole", "nav.tribunes": "Tribunes &amp; presse", "nav.audencia": "L'institution", "nav.contact": "Échanger",
+      "nav.conf": "Interventions", "nav.video": "Prises de parole", "nav.tribunes": "Tribunes &amp; presse", "nav.audencia": "L'institution", "nav.books": "Lectures IA", "nav.contact": "Échanger",
       "hero.eyebrow": "Directeur Général · Audencia Business School",
-      "hero.cta": "Échanger avec moi",
+      "hero.cta": "Échanger avec moi", "hero.books": "Lectures IA",
       "hero.statement": "Plus de vingt ans à diriger des écoles de management et à étudier comment l’innovation, et aujourd’hui l’IA, transforme les organisations et la manière d’apprendre.",
       "hero.subtitle": "Professeur en management de l'innovation, directeur d'Audencia Business School, l'une des meilleures écoles de management en France, 36<sup>ème</sup> meilleure business school du monde au Financial Times 2026 et 34<sup>ème</sup> meilleur programme en management dans le classement international QS 2027.",
       "stats.tribunes": "Tribunes &amp; médias", "stats.articles": "Articles évalués par les pairs",
@@ -869,7 +876,7 @@
       "career.role5": "Doyen Associé — ISC Paris",
       "career.role6": "Doyen du corps professoral — EM Normandie",
       "career.role7": "Directeur des Affaires Académiques — Excelia",
-      "pub.kicker": "Recherche académique", "pub.h2": "Publications sélectionnées",
+      "pub.kicker": "Recherche académique", "pub.h2": "Publications sélectionnées", "pub.books": "📚 Découvrir ma sélection commentée d'ouvrages sur l'intelligence artificielle →",
       "conf.kicker": "Interventions", "conf.h2": "Conférences", "conf.by": "Organisé par",
       "video.kicker": "Prises de parole", "video.h2": "Interviews vidéo",
       "book.kicker": "Parution", "book.h2": "Ouvrage", "book.cta": "Commander →",
@@ -902,9 +909,9 @@
     en: {
       pageTitle: "Sébastien Tran – Dean, Audencia Business School",
       "nav.about": "About", "nav.book": "New Release", "nav.career": "Career", "nav.publications": "Academic Research",
-      "nav.conf": "Speaking", "nav.video": "Media Appearances", "nav.tribunes": "Op-eds &amp; Press", "nav.audencia": "The Institution", "nav.contact": "Get in touch",
+      "nav.conf": "Speaking", "nav.video": "Media Appearances", "nav.tribunes": "Op-eds &amp; Press", "nav.audencia": "The Institution", "nav.books": "AI Reading List", "nav.contact": "Get in touch",
       "hero.eyebrow": "Dean · Audencia Business School",
-      "hero.cta": "Get in touch",
+      "hero.cta": "Get in touch", "hero.books": "AI Reading List",
       "hero.statement": "More than twenty years leading business schools and studying how innovation, and now AI, is reshaping organizations and the way we learn.",
       "hero.subtitle": "Professor of Innovation Management, Dean of Audencia Business School, one of the leading management schools in France, ranked 36<sup>th</sup> best business school in the world by the Financial Times 2026 and 34<sup>th</sup> best management programme in the QS international ranking 2027.",
       "stats.tribunes": "Op-eds &amp; media", "stats.articles": "Peer-reviewed articles",
@@ -920,7 +927,7 @@
       "career.role5": "Associate Dean — ISC Paris",
       "career.role6": "Dean for Faculty — EM Normandie",
       "career.role7": "Director of Academic Affairs — Excelia",
-      "pub.kicker": "Academic Research", "pub.h2": "Selected Publications",
+      "pub.kicker": "Academic Research", "pub.h2": "Selected Publications", "pub.books": "📚 Explore my annotated reading list on artificial intelligence →",
       "conf.kicker": "Speaking", "conf.h2": "Conferences &amp; Talks", "conf.by": "Organised by",
       "video.kicker": "Media Appearances", "video.h2": "Video Interviews",
       "book.kicker": "New Release", "book.h2": "Book", "book.cta": "Order →",
